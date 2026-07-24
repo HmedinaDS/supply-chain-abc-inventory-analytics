@@ -13,13 +13,12 @@ This project provides an end-to-end Data Analytics solution for supply chain man
 * **Class A Items:** Account for **79.44%** of total revenue.
 * **Class B & C Items:** Represent the remaining 20.56% of sales volume.
 
-![ABC Analysis](docs/page1_abc_analysis.png)
+![ABC Analysis](docs/abc_count_bar.png)
 
 ### 2. Operational Inventory & Reorder Thresholds
 * Visualizing critical **Reorder Points (ROP)** and **Safety Stock (SS)** levels per managed product.
 
-![ROP Control](docs/page2_rop_control.png)
-
+![ROP Control](docs/abc_revenue_pie.png) 
 ---
 ## 🛠️ Tools & Tech Stack
 * **ETL & Data Processing:** KNIME Analytics Platform (`.knwf` file included in `/knime`).
